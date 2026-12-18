@@ -161,6 +161,8 @@ Participants tended to respond more slowly to incongruent arrows than congruent 
 ### On-your-mind rating
 Ratings were either 2 or 3, so there was too little range to conclusively determine anything about whether it relates to the congruency effect.
 
+**Thank you, enjoy the experiment!**
+
 ## References
 - Bugg, J. M., & Crump, M. J. (2012). In Support of a Distinction between Voluntary and Stimulus-Driven Control: A Review of the Literature on Proportion Congruent Effects. Frontiers in psychology, 3, 367. https://doi.org/10.3389/fpsyg.2012.00367
 - Eriksen, B. A., & Eriksen, C. W. (1974). Effects of Noise Letters Upon the Identification of a Target Letter in a Nonsearch Task. Perception & Psychophysics, 16(1), 143–149. https://doi.org/10.3758/BF03203267
