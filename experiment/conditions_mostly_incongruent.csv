@@ -1,0 +1,11 @@
+stimulus,congruency,target_direction,correct_key,block_type
+> > < > >,incongruent,left,left,mostly_incongruent
+> > < > >,incongruent,left,left,mostly_incongruent
+> > < > >,incongruent,left,left,mostly_incongruent
+> > < > >,incongruent,left,left,mostly_incongruent
+< < > < < ,incongruent,right,right,mostly_incongruent
+< < > < <,incongruent,right,right,mostly_incongruent
+< < > < < ,incongruent,right,right,mostly_incongruent
+< < > < <,incongruent,right,right,mostly_incongruent
+< < < < <,congruent,left,left,mostly_incongruent
+> > > > >,congruent,right,right,mostly_incongruent

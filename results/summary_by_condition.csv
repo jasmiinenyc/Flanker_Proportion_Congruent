@@ -1,0 +1,5 @@
+block_type,congruency,mean_rt_ms,sd_rt_ms,n,accuracy_percent
+mostly_congruent,congruent,368.4,10.5,3,100.0
+mostly_congruent,incongruent,444.9,7.7,3,97.2
+mostly_incongruent,congruent,368.9,10.9,3,100.0
+mostly_incongruent,incongruent,440.0,8.7,3,96.5

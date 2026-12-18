@@ -1,0 +1,9 @@
+stimulus,congruency,target_direction,correct_key,block_type
+< < < < <,congruent,left,left,practice
+< < < < <,congruent,left,left,practice
+> > > > >,congruent,right,right,practice
+> > > > >,congruent,right,right,practice
+> > < > >,incongruent,left,left,practice
+> > < > >,incongruent,left,left,practice
+< < > < <,incongruent,right,right,practice
+< < > < <,incongruent,right,right,practice

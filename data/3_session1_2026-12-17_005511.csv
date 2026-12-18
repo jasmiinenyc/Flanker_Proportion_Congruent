@@ -1,0 +1,49 @@
+participant,session,age,gender,on_mind_rating,date,phase,block_number,block_type,trials_per_block,trial_in_block,trial_number,stimulus,congruency,target_direction,correct_key,response,correct,miss,rt_ms
+3,1,21,Male,2,2026-12-17 00:55:11,practice,0,practice,10,1,1,> > > > >,congruent,right,right,right,1,0,437.6
+3,1,21,Male,2,2026-12-17 00:55:11,practice,0,practice,10,2,2,> > < > >,incongruent,left,left,left,1,0,405.7
+3,1,21,Male,2,2026-12-17 00:55:11,practice,0,practice,10,3,3,< < > < <,incongruent,right,right,right,1,0,496.5
+3,1,21,Male,2,2026-12-17 00:55:11,practice,0,practice,10,4,4,< < > < <,incongruent,right,right,right,1,0,397.8
+3,1,21,Male,2,2026-12-17 00:55:11,practice,0,practice,10,5,5,> > < > >,incongruent,left,left,left,1,0,474.3
+3,1,21,Male,2,2026-12-17 00:55:11,practice,0,practice,10,6,6,< < < < <,congruent,left,left,left,1,0,369.5
+3,1,21,Male,2,2026-12-17 00:55:11,practice,0,practice,10,7,7,> > > > >,congruent,right,right,right,1,0,368.1
+3,1,21,Male,2,2026-12-17 00:55:11,practice,0,practice,10,8,8,< < < < <,congruent,left,left,left,1,0,354.0
+3,1,21,Male,2,2026-12-17 00:55:11,main,1,mostly_incongruent,10,1,9,> > < > >,incongruent,left,left,left,1,0,455.9
+3,1,21,Male,2,2026-12-17 00:55:11,main,1,mostly_incongruent,10,2,10,< < > < < ,incongruent,right,right,right,1,0,428.7
+3,1,21,Male,2,2026-12-17 00:55:11,main,1,mostly_incongruent,10,3,11,> > < > >,incongruent,left,left,left,1,0,401.6
+3,1,21,Male,2,2026-12-17 00:55:11,main,1,mostly_incongruent,10,4,12,> > < > >,incongruent,left,left,left,1,0,411.4
+3,1,21,Male,2,2026-12-17 00:55:11,main,1,mostly_incongruent,10,5,13,< < > < < ,incongruent,right,right,right,1,0,531.9
+3,1,21,Male,2,2026-12-17 00:55:11,main,1,mostly_incongruent,10,6,14,< < < < <,congruent,left,left,left,1,0,389.5
+3,1,21,Male,2,2026-12-17 00:55:11,main,1,mostly_incongruent,10,7,15,< < > < <,incongruent,right,right,right,1,0,480.3
+3,1,21,Male,2,2026-12-17 00:55:11,main,1,mostly_incongruent,10,8,16,> > < > >,incongruent,left,left,left,1,0,425.7
+3,1,21,Male,2,2026-12-17 00:55:11,main,1,mostly_incongruent,10,9,17,> > > > >,congruent,right,right,right,1,0,400.7
+3,1,21,Male,2,2026-12-17 00:55:11,main,1,mostly_incongruent,10,10,18,< < > < <,incongruent,right,right,right,1,0,450.3
+3,1,21,Male,2,2026-12-17 00:55:11,main,2,mostly_congruent,10,1,19,< < < < <,congruent,left,left,left,1,0,330.5
+3,1,21,Male,2,2026-12-17 00:55:11,main,2,mostly_congruent,10,2,20,> > > > >,congruent,right,right,right,1,0,321.6
+3,1,21,Male,2,2026-12-17 00:55:11,main,2,mostly_congruent,10,3,21,> > > > >,congruent,right,right,right,1,0,322.7
+3,1,21,Male,2,2026-12-17 00:55:11,main,2,mostly_congruent,10,4,22,< < < < <,congruent,left,left,left,1,0,347.0
+3,1,21,Male,2,2026-12-17 00:55:11,main,2,mostly_congruent,10,5,23,> > < > >,incongruent,left,left,left,1,0,428.5
+3,1,21,Male,2,2026-12-17 00:55:11,main,2,mostly_congruent,10,6,24,> > > > >,congruent,right,right,right,1,0,353.7
+3,1,21,Male,2,2026-12-17 00:55:11,main,2,mostly_congruent,10,7,25,> > > > >,congruent,right,right,right,1,0,390.3
+3,1,21,Male,2,2026-12-17 00:55:11,main,2,mostly_congruent,10,8,26,< < > < <,incongruent,right,right,right,1,0,441.5
+3,1,21,Male,2,2026-12-17 00:55:11,main,2,mostly_congruent,10,9,27,< < < < <,congruent,left,left,left,1,0,358.4
+3,1,21,Male,2,2026-12-17 00:55:11,main,2,mostly_congruent,10,10,28,< < < < <,congruent,left,left,left,1,0,392.6
+3,1,21,Male,2,2026-12-17 00:55:11,main,3,mostly_congruent,10,1,29,> > > > >,congruent,right,right,right,1,0,368.1
+3,1,21,Male,2,2026-12-17 00:55:11,main,3,mostly_congruent,10,2,30,> > > > >,congruent,right,right,right,1,0,381.1
+3,1,21,Male,2,2026-12-17 00:55:11,main,3,mostly_congruent,10,3,31,> > > > >,congruent,right,right,right,1,0,337.2
+3,1,21,Male,2,2026-12-17 00:55:11,main,3,mostly_congruent,10,4,32,< < > < <,incongruent,right,right,right,1,0,456.1
+3,1,21,Male,2,2026-12-17 00:55:11,main,3,mostly_congruent,10,5,33,< < < < <,congruent,left,left,left,1,0,364.3
+3,1,21,Male,2,2026-12-17 00:55:11,main,3,mostly_congruent,10,6,34,> > > > >,congruent,right,right,right,1,0,379.9
+3,1,21,Male,2,2026-12-17 00:55:11,main,3,mostly_congruent,10,7,35,< < < < <,congruent,left,left,left,1,0,400.9
+3,1,21,Male,2,2026-12-17 00:55:11,main,3,mostly_congruent,10,8,36,> > < > >,incongruent,left,left,left,1,0,465.5
+3,1,21,Male,2,2026-12-17 00:55:11,main,3,mostly_congruent,10,9,37,< < < < <,congruent,left,left,left,1,0,356.2
+3,1,21,Male,2,2026-12-17 00:55:11,main,3,mostly_congruent,10,10,38,< < < < <,congruent,left,left,left,1,0,389.6
+3,1,21,Male,2,2026-12-17 00:55:11,main,4,mostly_incongruent,10,1,39,> > > > >,congruent,right,right,right,1,0,359.7
+3,1,21,Male,2,2026-12-17 00:55:11,main,4,mostly_incongruent,10,2,40,> > < > >,incongruent,left,left,left,1,0,364.2
+3,1,21,Male,2,2026-12-17 00:55:11,main,4,mostly_incongruent,10,3,41,< < > < <,incongruent,right,right,right,1,0,481.5
+3,1,21,Male,2,2026-12-17 00:55:11,main,4,mostly_incongruent,10,4,42,> > < > >,incongruent,left,left,left,1,0,388.7
+3,1,21,Male,2,2026-12-17 00:55:11,main,4,mostly_incongruent,10,5,43,< < > < < ,incongruent,right,right,right,1,0,449.2
+3,1,21,Male,2,2026-12-17 00:55:11,main,4,mostly_incongruent,10,6,44,< < > < < ,incongruent,right,right,right,1,0,511.8
+3,1,21,Male,2,2026-12-17 00:55:11,main,4,mostly_incongruent,10,7,45,< < > < <,incongruent,right,right,right,1,0,452.4
+3,1,21,Male,2,2026-12-17 00:55:11,main,4,mostly_incongruent,10,8,46,> > < > >,incongruent,left,left,left,1,0,446.2
+3,1,21,Male,2,2026-12-17 00:55:11,main,4,mostly_incongruent,10,9,47,> > < > >,incongruent,left,left,left,1,0,506.8
+3,1,21,Male,2,2026-12-17 00:55:11,main,4,mostly_incongruent,10,10,48,< < < < <,congruent,left,left,left,1,0,374.0
